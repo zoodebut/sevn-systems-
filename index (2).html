@@ -1,0 +1,501 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sevn Systems — Votre système d’acquisition sur mesure</title>
+<meta name="description" content="Sevn Systems conçoit un système d’acquisition sur mesure, de la campagne au CRM, pour mieux gérer vos prospects, vos ventes et votre retour sur investissement.">
+<link rel="icon" href="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMTIwIiBoZWlnaHQ9IjEyMCIgdmlld0JveD0iMCAwIDEyMCAxMjAiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+CiAgPHRpdGxlPlN5bWJvbGUgU0U3TiDigJQgY2FycsOpIHNvbWJyZTwvdGl0bGU+CiAgPHJlY3QgeD0iMCIgeT0iMCIgd2lkdGg9IjEyMCIgaGVpZ2h0PSIxMjAiIHJ4PSIyOCIgZmlsbD0iIzFEMUQxRiIvPgogIDx0ZXh0IHg9IjYwIiB5PSI2NCIgZm9udC1mYW1pbHk9IkludGVyLC1hcHBsZS1zeXN0ZW0sQmxpbmtNYWNTeXN0ZW1Gb250LCdTZWdvZSBVSScsc2Fucy1zZXJpZiIgZm9udC1zaXplPSIzNCIgZm9udC13ZWlnaHQ9IjgwMCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZG9taW5hbnQtYmFzZWxpbmU9ImNlbnRyYWwiPjx0c3BhbiBmaWxsPSIjRkZGRkZGIj5TRTwvdHNwYW4+PHRzcGFuIGZpbGw9IiMxRjhCRkYiPjc8L3RzcGFuPjx0c3BhbiBmaWxsPSIjRkZGRkZGIj5OPC90c3Bhbj48L3RleHQ+Cjwvc3ZnPgo=">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* ============================================================
+   SEVN SYSTEMS — style global (toutes les pages)
+   Design épuré type Apple · bleu électrique
+   ============================================================ */
+:root{
+  --blue:#0071E3;
+  --blue-elec:#1F8BFF;
+  --blue-deep:#0257B0;
+  --ink:#1D1D1F;
+  --grey:#6E6E73;
+  --grey-2:#86868B;
+  --line:#E8E8ED;
+  --wash:#F5F5F7;
+  --wash-2:#EEF1F5;
+  --wash-blue:#F0F6FF;
+  --white:#FFFFFF;
+  --r:20px;
+  --shadow:0 4px 24px rgba(0,0,0,.06);
+  --shadow-lg:0 20px 60px rgba(0,0,0,.10);
+  --maxw:1120px;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:'Inter',-apple-system,BlinkMacSystemFont,sans-serif;color:var(--ink);background:var(--white);line-height:1.5;-webkit-font-smoothing:antialiased;font-weight:400}
+.wrap{max-width:var(--maxw);margin:0 auto;padding:0 28px}
+a{color:inherit;text-decoration:none}
+img,svg{display:block}
+h1,h2,h3,h4{font-weight:600;letter-spacing:-.022em;line-height:1.07}
+.blue{color:var(--blue)}
+section{padding:100px 0}
+
+.display{font-size:clamp(40px,6vw,72px);font-weight:600;letter-spacing:-.03em;line-height:1.04}
+.h2{font-size:clamp(30px,4.4vw,50px);font-weight:600;letter-spacing:-.028em;line-height:1.08}
+.h3{font-size:clamp(22px,2.6vw,30px);font-weight:600;letter-spacing:-.02em}
+.lead{font-size:clamp(18px,2.1vw,23px);font-weight:400;color:var(--grey);letter-spacing:-.01em;line-height:1.45}
+.kick{display:inline-block;font-size:13.5px;font-weight:600;color:var(--blue);letter-spacing:.02em;margin-bottom:16px}
+.center{text-align:center}
+.mt-s{margin-top:14px}.mt-m{margin-top:24px}.mt-l{margin-top:40px}
+
+/* NAV */
+header{position:sticky;top:0;z-index:100;background:rgba(255,255,255,.75);backdrop-filter:saturate(180%) blur(20px);-webkit-backdrop-filter:saturate(180%) blur(20px);border-bottom:1px solid rgba(0,0,0,.06)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:64px}
+.brand{display:flex;align-items:center;flex-shrink:0}
+.brand img,.brand svg{height:23px;width:auto;display:block}
+.navlinks{display:flex;gap:21px;align-items:center}
+.navlinks a{font-size:13.5px;font-weight:400;color:var(--ink);opacity:.82;transition:.2s;white-space:nowrap}
+.navlinks a:hover,.navlinks a.active{opacity:1;color:var(--blue)}
+.navright{display:flex;align-items:center;gap:12px;flex-shrink:0}
+.btn{display:inline-flex;align-items:center;gap:7px;background:var(--blue);color:#fff;padding:11px 20px;border-radius:980px;font-weight:500;font-size:14.5px;border:none;cursor:pointer;font-family:inherit;transition:.25s;white-space:nowrap}
+.btn:hover{background:var(--blue-deep)}
+.btn.lg{padding:15px 28px;font-size:16.5px}
+.btn.ghost{background:var(--wash-2);color:var(--ink)}
+.btn.ghost:hover{background:var(--line)}
+.btn.white{background:#fff;color:var(--ink)}.btn.white:hover{background:var(--wash)}
+.menutog{display:none;background:none;border:none;font-size:22px;cursor:pointer}
+.langswitch{display:flex;background:var(--wash-2);border-radius:980px;padding:3px}
+.langswitch button{background:none;border:none;font-family:inherit;font-size:13px;font-weight:500;color:var(--grey);padding:6px 13px;border-radius:980px;cursor:pointer;transition:.2s}
+.langswitch button.active{background:#fff;color:var(--ink);box-shadow:var(--shadow)}
+
+/* HERO */
+.hero{padding:80px 0 70px}
+.hero-grid{display:grid;grid-template-columns:1.12fr .88fr;gap:52px;align-items:center}
+.pill{display:inline-flex;align-items:center;gap:8px;background:var(--wash-blue);color:var(--blue);font-size:13.5px;font-weight:500;padding:7px 14px;border-radius:980px;margin-bottom:24px}
+.pill .d{width:6px;height:6px;border-radius:50%;background:var(--blue)}
+.hero h1{max-width:15ch}
+.hero h1 .fade{color:var(--grey-2)}
+.hero .lead{margin:22px 0 32px;max-width:46ch}
+.trust-row{display:flex;gap:10px;flex-wrap:wrap;margin-top:32px}
+.chip{display:inline-flex;align-items:center;gap:7px;font-size:13px;font-weight:500;color:var(--ink);background:var(--wash);padding:9px 15px;border-radius:980px}
+
+/* FORM CARD */
+.formcard{background:#fff;border:1px solid var(--line);border-radius:24px;padding:32px;box-shadow:var(--shadow-lg)}
+.formcard h3{font-size:22px;font-weight:600;letter-spacing:-.02em;margin-bottom:6px}
+.formcard p.sub{font-size:14px;color:var(--grey);margin-bottom:22px}
+.field{margin-bottom:12px}
+.field input,.field select{width:100%;padding:14px 15px;border:1px solid var(--line);border-radius:13px;font-family:inherit;font-size:15px;color:var(--ink);background:#fff;transition:.2s;-webkit-appearance:none;appearance:none}
+.field select{color:var(--grey);background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath fill='%2386868B' d='M6 8L0 2l1.4-1.4L6 5.2 10.6.6 12 2z'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 15px center}
+.field input:focus,.field select:focus{outline:none;border-color:var(--blue);box-shadow:0 0 0 4px rgba(0,113,227,.12)}
+.formcard .btn{width:100%;justify-content:center;margin-top:8px;padding:15px}
+.formcard .fineprint{font-size:12px;color:var(--grey-2);text-align:center;margin-top:14px;line-height:1.5}
+
+/* STATS BAR */
+.statbar{border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:var(--wash)}
+.statbar .wrap{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;padding:42px 28px}
+.stat{text-align:center}
+.stat .num{font-size:clamp(28px,3vw,42px);font-weight:600;letter-spacing:-.03em;color:var(--ink);line-height:1;white-space:nowrap}
+.stat .lab{font-size:14px;color:var(--grey);margin:12px auto 0;max-width:230px;line-height:1.45}
+
+/* SECTION HEAD */
+.shead{max-width:660px;margin:0 auto 56px;text-align:center}
+.shead p{margin-top:18px}
+.shead.left{margin-left:0;text-align:left}
+
+/* CARDS GRID */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:24px}
+.grid-4{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.card{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:30px;transition:.3s}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.card .ic{width:50px;height:50px;border-radius:13px;background:var(--wash-blue);display:grid;place-items:center;font-size:23px;margin-bottom:20px}
+.card h3{font-size:19px;font-weight:600;margin-bottom:10px}
+.card p{font-size:15px;color:var(--grey);line-height:1.55}
+.card .kpi{margin-top:14px;font-size:14px;font-weight:600;color:var(--blue)}
+
+/* 7 SYSTEMS DARK */
+.systems{background:var(--ink);color:#fff}
+.systems .kick{color:var(--blue-elec)}
+.systems .shead p{color:var(--grey-2)}
+.sysflow{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.08);border-radius:var(--r);overflow:hidden}
+.sysstep{background:#1D1D1F;padding:30px 24px;transition:.35s;position:relative;min-height:200px}
+.sysstep:hover{background:#26262A}
+.sysstep .idx{font-size:13px;font-weight:600;color:var(--blue-elec);margin-bottom:20px}
+.sysstep h3{font-size:20px;font-weight:600;margin-bottom:10px}
+.sysstep p{font-size:14px;color:var(--grey-2);line-height:1.55}
+.sysstep.hl{background:linear-gradient(160deg,#0071E3,#0257B0)}
+.sysstep.hl p{color:rgba(255,255,255,.85)}.sysstep.hl .idx{color:#fff}
+.sysstep .badge{position:absolute;top:24px;right:22px;font-size:10px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;background:rgba(255,255,255,.92);color:var(--blue-deep);padding:4px 9px;border-radius:6px}
+
+/* SECTORS */
+.sectors{background:var(--wash)}
+.secgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.seccard{background:#fff;border-radius:16px;padding:24px;transition:.3s;position:relative;display:block}
+.seccard:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.seccard .e{font-size:28px;display:block;margin-bottom:14px}
+.seccard h4{font-size:16.5px;font-weight:600;margin-bottom:4px}
+.seccard .m{font-size:13px;color:var(--grey)}
+.seccard .star{position:absolute;top:18px;right:18px;font-size:11px;font-weight:600;color:#B4530A;background:#FFF0E6;padding:3px 9px;border-radius:980px}
+
+/* CRM SPOTLIGHT */
+.spot{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+.spot ul{list-style:none;display:flex;flex-direction:column;gap:14px;margin-top:24px}
+.spot li{display:flex;gap:12px;align-items:flex-start;font-size:16px}
+.spot li .ck{flex-shrink:0;width:22px;height:22px;border-radius:50%;background:var(--blue);color:#fff;display:grid;place-items:center;font-size:12px;margin-top:2px}
+.mock{background:#fff;border:1px solid var(--line);border-radius:18px;box-shadow:var(--shadow-lg);overflow:hidden}
+.mock .top{display:flex;align-items:center;gap:6px;padding:13px 15px;border-bottom:1px solid var(--line)}
+.mock .top i{width:11px;height:11px;border-radius:50%}
+.mock .top i:nth-child(1){background:#FF5F57}.mock .top i:nth-child(2){background:#FEBC2E}.mock .top i:nth-child(3){background:#28C840}
+.mock .top span{margin-left:10px;font-size:12.5px;color:var(--grey-2)}
+.mock .list{padding:15px}
+.mrow{display:flex;align-items:center;justify-content:space-between;padding:13px;border-radius:11px;margin-bottom:8px;background:var(--wash)}
+.mrow .who{display:flex;align-items:center;gap:11px}
+.mrow .av{width:32px;height:32px;border-radius:50%;background:var(--blue);color:#fff;display:grid;place-items:center;font-size:12px;font-weight:600}
+.mrow .who b{font-size:13.5px;font-weight:500;display:block}
+.mrow .who small{font-size:11.5px;color:var(--grey)}
+.tag{font-size:11px;font-weight:600;padding:4px 10px;border-radius:980px;white-space:nowrap}
+.tag.n{background:#E3F0FF;color:var(--blue-deep)}.tag.h{background:#FFF0E6;color:#B4530A}.tag.w{background:#E4F8ED;color:#0B7A43}
+
+/* TESTIMONIALS */
+.tgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.tcard{background:var(--wash);border-radius:var(--r);padding:30px}
+.tcard .stars{color:#FF9F0A;font-size:14px;letter-spacing:3px;margin-bottom:14px}
+.tcard p{font-size:15.5px;color:var(--ink);line-height:1.6;margin-bottom:20px}
+.tcard .by{display:flex;align-items:center;gap:12px}
+.tcard .av{width:40px;height:40px;border-radius:50%;background:var(--blue);color:#fff;display:grid;place-items:center;font-weight:600;font-size:14px}
+.tcard .by b{font-size:14px;font-weight:600;display:block}
+.tcard .by small{font-size:12.5px;color:var(--grey)}
+
+/* CASE STUDIES */
+.caserow{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center;padding:48px 0;border-bottom:1px solid var(--line)}
+.caserow:last-child{border-bottom:none}
+.caserow.rev .caseimg{order:-1}
+.casemetrics{display:flex;gap:32px;margin:22px 0}
+.casemetrics .m .n{font-size:34px;font-weight:700;letter-spacing:-.02em;color:var(--blue)}
+.casemetrics .m .l{font-size:13px;color:var(--grey);margin-top:2px}
+.caseimg{background:linear-gradient(150deg,var(--wash-blue),var(--wash));border-radius:var(--r);min-height:260px;display:grid;place-items:center;border:1px solid var(--line);padding:30px}
+
+/* FAQ */
+.faq{max-width:760px;margin:0 auto}
+.qa{border-bottom:1px solid var(--line);padding:22px 0}
+.qa summary{font-size:17px;font-weight:600;cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:16px}
+.qa summary::-webkit-details-marker{display:none}
+.qa summary::after{content:"+";font-size:22px;color:var(--blue);font-weight:400}
+.qa[open] summary::after{content:"–"}
+.qa p{color:var(--grey);font-size:15.5px;margin-top:14px;line-height:1.6}
+
+/* BLOG */
+.bloggrid{display:grid;grid-template-columns:repeat(3,1fr);gap:26px}
+.post{border:1px solid var(--line);border-radius:var(--r);overflow:hidden;transition:.3s;display:block;background:#fff}
+.post:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.post .thumb{height:170px;background:linear-gradient(150deg,var(--blue-elec),var(--blue-deep));display:grid;place-items:center;color:#fff;font-size:40px}
+.post .thumb.g2{background:linear-gradient(150deg,#7A5AF8,#0257B0)}
+.post .thumb.g3{background:linear-gradient(150deg,#0B7A43,#0071E3)}
+.post .thumb.g4{background:linear-gradient(150deg,#B4530A,#1D1D1F)}
+.post .body{padding:22px}
+.post .cat{font-size:12px;font-weight:600;color:var(--blue);text-transform:uppercase;letter-spacing:.04em}
+.post h3{font-size:18px;font-weight:600;margin:8px 0 8px;line-height:1.3}
+.post .meta{font-size:12.5px;color:var(--grey-2)}
+.post .exc{font-size:14px;color:var(--grey);margin-top:10px;line-height:1.5}
+
+/* ARTICLE */
+.article{max-width:720px;margin:0 auto;padding:60px 28px 40px}
+.article .cat{font-size:13px;font-weight:600;color:var(--blue);text-transform:uppercase;letter-spacing:.04em}
+.article h1{font-size:clamp(30px,4.5vw,44px);font-weight:600;letter-spacing:-.028em;line-height:1.12;margin:14px 0}
+.article .meta{font-size:14px;color:var(--grey-2);margin-bottom:36px;padding-bottom:24px;border-bottom:1px solid var(--line)}
+.article h2{font-size:26px;font-weight:600;margin:36px 0 14px;letter-spacing:-.02em}
+.article h3{font-size:20px;font-weight:600;margin:26px 0 10px}
+.article p{font-size:17px;color:#333;line-height:1.7;margin-bottom:18px}
+.article ul{margin:0 0 18px 22px}.article li{font-size:17px;color:#333;line-height:1.7;margin-bottom:8px}
+.article .callout{background:var(--wash-blue);border-radius:14px;padding:22px 24px;margin:26px 0;font-size:16px;color:var(--ink)}
+
+/* PAGE HEADER (interior) */
+.pagehead{padding:80px 0 50px;text-align:center;background:var(--wash)}
+.pagehead .lead{max-width:620px;margin:18px auto 0}
+
+/* FINAL CTA */
+.final .box{background:var(--ink);border-radius:30px;padding:80px 40px;color:#fff;text-align:center}
+.final .kick{color:var(--blue-elec)}
+.final h2{color:#fff;margin-bottom:16px}
+.final p{color:var(--grey-2);font-size:19px;max-width:520px;margin:0 auto 32px}
+
+/* FOOTER */
+footer{background:var(--wash);padding:60px 0 36px;font-size:13px}
+.foot{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:40px}
+.foot .brand img{height:24px;margin-bottom:16px}
+.foot .desc{color:var(--grey);max-width:280px;line-height:1.6}
+.foot h5{font-size:12px;font-weight:600;color:var(--ink);margin-bottom:14px;text-transform:uppercase;letter-spacing:.04em}
+.foot a{display:block;color:var(--grey);margin-bottom:9px;transition:.2s}
+.foot a:hover{color:var(--blue)}
+.foot-bot{max-width:var(--maxw);margin:48px auto 0;padding:22px 28px 0;border-top:1px solid var(--line);display:flex;justify-content:space-between;color:var(--grey-2);flex-wrap:wrap;gap:10px}
+
+@media(max-width:900px){
+  section{padding:72px 0}
+  .hero-grid,.spot,.grid-3,.grid-2,.caserow,.bloggrid,.tgrid{grid-template-columns:1fr;gap:32px}
+  .caserow.rev .caseimg{order:0}
+  .sysflow,.secgrid,.grid-4{grid-template-columns:repeat(2,1fr)}
+  .statbar .wrap{grid-template-columns:repeat(2,1fr);gap:30px}
+  .navlinks{display:none}
+  .menutog{display:block}
+  .foot{grid-template-columns:1fr 1fr}
+}
+@media(max-width:520px){
+  .sysflow,.secgrid,.grid-4{grid-template-columns:1fr}
+  .foot{grid-template-columns:1fr}
+  .casemetrics{gap:20px}
+}
+
+/* ============ MEGA MENU (déroulant par familles) ============ */
+.hasmega{position:static;display:flex;align-items:center}
+.megatrigger{display:inline-flex;align-items:center;gap:5px;cursor:pointer}
+.megatrigger .car{font-size:9px;transition:.2s}
+.hasmega:hover .megatrigger .car{transform:rotate(180deg)}
+.mega{position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);box-shadow:var(--shadow-lg);opacity:0;visibility:hidden;transform:translateY(-8px);transition:.22s;z-index:200}
+.hasmega:hover .mega,.mega:hover{opacity:1;visibility:visible;transform:none}
+.mega-inner{max-width:var(--maxw);margin:0 auto;display:grid;grid-template-columns:repeat(4,1fr);gap:34px;padding:34px 28px}
+.mega-col h5{font-size:12px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;color:var(--blue);margin-bottom:14px}
+.mega-col a{display:block;font-size:14.5px;color:var(--ink);opacity:.9;padding:7px 0;transition:.15s;font-weight:600}
+.mega-col a:hover{opacity:1;color:var(--blue);transform:translateX(2px)}
+.mega-col a small{display:block;font-weight:400;font-size:12px;color:var(--grey-2);margin-top:1px}
+.mega-foot{border-top:1px solid var(--line);background:var(--wash)}
+.mega-foot .fin{max-width:var(--maxw);margin:0 auto;padding:15px 28px;display:flex;justify-content:space-between;align-items:center}
+.mega-foot span{font-size:13.5px;color:var(--grey)}
+.anchor{scroll-margin-top:90px}
+@media(max-width:900px){.mega{display:none!important}.hasmega{display:none}}
+
+</style>
+<style>
+@media (min-width:901px) and (max-width:1200px){.navlinks{gap:10px}.navlinks a{font-size:12px}}
+@media (max-width:900px){header .navlinks{position:absolute;top:100%;left:0;right:0;background:#fff;padding:18px 24px;flex-direction:column;align-items:flex-start;box-shadow:0 12px 24px #0001;max-height:70vh;overflow:auto}}
+</style><style>.rdv-float{position:fixed;right:24px;bottom:24px;bottom:calc(24px + env(safe-area-inset-bottom));z-index:90;box-shadow:0 8px 26px #0071e34d;text-decoration:none}.rdv-float:focus-visible{outline:3px solid #111;outline-offset:3px}@media(max-width:600px){.rdv-float{right:12px;bottom:calc(12px + env(safe-area-inset-bottom));font-size:14px;padding:12px 17px}body{padding-bottom:72px}}</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap nav">
+    <a href="index.html" class="brand"><svg width="360" height="72" viewBox="0 0 360 72" xmlns="http://www.w3.org/2000/svg">
+  <title>SE7N SYSTEMS — logo fond clair</title>
+  <text x="0" y="50" font-family="Inter,-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-size="42" font-weight="800" letter-spacing="0.5">
+    <tspan fill="#1D1D1F">SE</tspan><tspan fill="#1F8BFF">7</tspan><tspan fill="#1D1D1F">N </tspan><tspan fill="#1F8BFF">SYSTEMS</tspan>
+  </text>
+</svg>
+</a>
+    <nav class="navlinks">
+      <a href="methode.html" data-fr="Méthode" data-en="Method">Méthode</a>
+      <a href="crm-sur-mesure.html" data-fr="CRM sur mesure" data-en="Custom CRM">CRM sur mesure</a>
+      <div class="hasmega">
+        <a href="secteurs.html" class="megatrigger"><span data-fr="Secteurs" data-en="Industries">Secteurs</span> <span class="car">▼</span></a>
+        <div class="mega"><div class="mega-inner">
+          <div class="mega-col"><h5 data-fr="🩺 Santé &amp; Médical" data-en="🩺 Health &amp; Medical" data-html>🩺 Santé &amp; Médical</h5>
+            <a href="secteurs.html#dentaire"><span data-fr="Dentaire" data-en="Dental">Dentaire</span><small data-fr="Implants, ortho, esthétique" data-en="Implants, orthodontics, cosmetic">Implants, ortho, esthétique</small></a>
+            <a href="secteurs.html#audio"><span data-fr="Audioprothèse" data-en="Hearing aids">Audioprothèse</span><small data-fr="Appareils, bilans auditifs" data-en="Devices, hearing tests">Appareils, bilans auditifs</small></a>
+          </div>
+          <div class="mega-col"><h5 data-fr="✨ Esthétique &amp; Beauté" data-en="✨ Aesthetics &amp; Beauty" data-html>✨ Esthétique &amp; Beauté</h5>
+            <a href="secteurs.html#esthetique"><span data-fr="Médecine esthétique" data-en="Aesthetic medicine">Médecine esthétique</span><small data-fr="Injections, laser" data-en="Injections, laser">Injections, laser</small></a>
+            <a href="secteurs.html#chirurgie"><span data-fr="Chirurgie esthétique" data-en="Cosmetic surgery">Chirurgie esthétique</span><small data-fr="Interventions, greffe" data-en="Procedures, grafts">Interventions, greffe</small></a>
+            <a href="secteurs.html#minceur"><span data-fr="Beauté &amp; minceur" data-en="Beauty &amp; body care" data-html>Beauté &amp; minceur</span><small data-fr="Cryolipolyse, soins corps" data-en="Cryolipolysis, body treatments">Cryolipolyse, soins corps</small></a>
+          </div>
+          <div class="mega-col"><h5 data-fr="⚡ Rénovation &amp; Énergie" data-en="⚡ Renovation &amp; Energy" data-html>⚡ Rénovation &amp; Énergie</h5>
+            <a href="secteurs.html#pac"><span data-fr="Pompe à chaleur" data-en="Heat pumps">Pompe à chaleur</span><small data-fr="PAC air/eau, air/air" data-en="Air/water, air/air heat pumps">PAC air/eau, air/air</small></a>
+            <a href="secteurs.html#solaire"><span data-fr="Panneaux solaires" data-en="Solar panels">Panneaux solaires</span><small data-fr="Photovoltaïque" data-en="Photovoltaic">Photovoltaïque</small></a>
+            <a href="secteurs.html#renovation"><span data-fr="Rénovation &amp; isolation" data-en="Renovation &amp; insulation" data-html>Rénovation &amp; isolation</span><small data-fr="Ampleur, MaPrimeRénov'" data-en="Deep retrofit, gov. grants">Ampleur, MaPrimeRénov'</small></a>
+          </div>
+          <div class="mega-col"><h5 data-fr="🏢 Autres secteurs" data-en="🏢 Other industries">🏢 Autres secteurs</h5>
+            <a href="secteurs.html#immobilier"><span data-fr="Immobilier" data-en="Real estate">Immobilier</span><small data-fr="Achat, vente, mandats" data-en="Buying, selling, listings">Achat, vente, mandats</small></a>
+            <a href="secteurs.html#patrimoine"><span data-fr="Patrimoine &amp; finance" data-en="Wealth &amp; finance" data-html>Patrimoine &amp; finance</span><small data-fr="SCPI, mutuelle senior" data-en="Real estate funds, senior insurance">SCPI, mutuelle senior</small></a>
+            <a href="secteurs.html#formation"><span data-fr="Formation &amp; écoles" data-en="Training &amp; schools" data-html>Formation &amp; écoles</span><small data-fr="Bachelor, MBA, CPF" data-en="Bachelor's, MBA, funded training">Bachelor, MBA, CPF</small></a>
+          </div>
+        </div>
+        <div class="mega-foot"><div class="fin"><span data-fr="Votre secteur n'est pas listé ?" data-en="Your industry isn't listed?">Votre secteur n'est pas listé ?</span><a href="contact.html" class="btn ghost" style="padding:8px 16px" data-fr="Parlons-en →" data-en="Let's talk →">Parlons-en →</a></div></div>
+        </div>
+      </div>
+      <a href="cas-clients.html" data-fr="Cas clients" data-en="Case studies">Cas clients</a>
+      <a href="pourquoi.html" data-fr="Pourquoi nous" data-en="Why us">Pourquoi nous</a>
+      <a href="blog.html" data-fr="Blog" data-en="Blog">Blog</a>
+      <a href="/rdv.html" data-fr="Prendre RDV" data-en="Book a call">Prendre RDV</a>
+    </nav>
+    <div class="navright">
+      <div class="langswitch"><button data-lang="fr" class="active">FR</button><button data-lang="en">EN</button></div>
+      <a href="contact.html" class="btn" data-fr="Devis gratuit" data-en="Free quote">Devis gratuit</a>
+      <button class="menutog" onclick="var n=document.querySelector('.navlinks');n.style.display=n.style.display==='flex'?'none':'flex'">☰</button>
+    </div>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="pill"><span class="d"></span><span data-fr="Acquisition · CRM · Pilotage commercial" data-en="Acquisition · CRM · Sales operations">Acquisition · CRM · Pilotage commercial</span></span>
+      <h1 class="display"><span data-fr="Votre acquisition." data-en="Your acquisition.">Votre acquisition.</span> <span class="fade" data-fr="Construite sur mesure." data-en="Built around your business.">Construite sur mesure.</span></h1>
+      <p class="lead" data-fr="Nous concevons et lançons rapidement un système complet adapté à votre marché, votre offre et votre processus de vente : campagnes, pages de conversion, qualification, CRM, relances et mesure de la performance. Vous échangez directement avec nous, les décisions sont prises vite et une première version opérationnelle peut être livrée sous 48 h." data-en="We rapidly design and launch a complete system around your market, offer and sales process: campaigns, conversion pages, qualification, CRM, follow-ups and performance tracking. You work directly with us, decisions happen fast, and a first operational version can be delivered within 48 hours.">Nous concevons et lançons rapidement un système complet adapté à votre marché, votre offre et votre processus de vente : campagnes, pages de conversion, qualification, CRM, relances et mesure de la performance. Vous échangez directement avec nous, les décisions sont prises vite et une première version opérationnelle peut être livrée sous 48 h.</p>
+      <div class="trust-row">
+        <span class="chip" data-fr="🧩 100% sur mesure" data-en="🧩 Fully bespoke">🧩 100% sur mesure</span>
+        <span class="chip" data-fr="⚡ Première version sous 48 h" data-en="⚡ First version within 48h">⚡ Première version sous 48 h</span>
+        <span class="chip" data-fr="🎯 Ciblage &amp; qualification" data-en="🎯 Targeting &amp; qualification" data-html>🎯 Ciblage &amp; qualification</span>
+        <span class="chip" data-fr="⚙️ CRM &amp; relances" data-en="⚙️ CRM &amp; follow-ups" data-html>⚙️ CRM &amp; relances</span>
+        <span class="chip" data-fr="📊 ROI mesurable" data-en="📊 Measurable ROI">📊 ROI mesurable</span>
+      </div>
+    </div>
+
+    <div class="formcard" id="devis">
+      <h3 data-fr="Construisons votre système" data-en="Let's build your system">Construisons votre système</h3>
+      <p class="sub" data-fr="Parlons de vos objectifs, de votre cible et de votre processus commercial." data-en="Let's discuss your goals, audience and sales process.">Parlons de vos objectifs, de votre cible et de votre processus commercial.</p>
+      <form id="leadForm" onsubmit="return submitLead(event)">
+        <div class="field"><input name="nom" type="text" placeholder="Nom / entreprise" data-fr-placeholder="Nom / entreprise" data-en-placeholder="Name / company" required></div>
+        <div class="field"><input name="email" type="email" placeholder="Email professionnel" data-fr-placeholder="Email professionnel" data-en-placeholder="Business email" required></div>
+        <div class="field"><input name="telephone" type="tel" placeholder="Téléphone" data-fr-placeholder="Téléphone" data-en-placeholder="Phone" required></div>
+        <div class="field">
+          <select name="secteur" required>
+            <option value="" data-fr="Votre secteur d'activité" data-en="Your industry">Votre secteur d'activité</option>
+            <option data-fr="Dentaire" data-en="Dental">Dentaire</option><option data-fr="Esthétique" data-en="Aesthetics">Esthétique</option><option data-fr="Pompe à chaleur" data-en="Heat pump">Pompe à chaleur</option>
+            <option data-fr="Panneaux solaires" data-en="Solar panels">Panneaux solaires</option><option data-fr="Rénovation" data-en="Renovation">Rénovation</option><option data-fr="Immobilier" data-en="Real estate">Immobilier</option>
+            <option data-fr="Audioprothèse" data-en="Hearing aids">Audioprothèse</option><option data-fr="Patrimoine / Finance" data-en="Wealth / Finance">Patrimoine / Finance</option><option data-fr="Autre" data-en="Other">Autre</option>
+          </select>
+        </div>
+        <button class="btn" type="submit" data-fr="Parler de mon projet →" data-en="Discuss my project →">Parler de mon projet →</button>
+        <p class="fineprint" id="formMsg" data-fr="Réponse sous 24h · Sans engagement · Données protégées" data-en="Reply within 24h · No commitment · Data protected">Réponse sous 24h · Sans engagement · Données protégées</p>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- STATS -->
+<div class="statbar">
+  <div class="wrap">
+    <div class="stat"><div class="num" style="color:var(--blue)" data-fr="Sur mesure" data-en="Bespoke">Sur mesure</div><div class="lab" data-fr="selon votre activité et votre offre" data-en="for your business and offer">selon votre activité et votre offre</div></div>
+    <div class="stat"><div class="num" data-fr="Complet" data-en="End-to-end">Complet</div><div class="lab" data-fr="de la campagne au suivi commercial" data-en="from campaign to sales follow-up">de la campagne au suivi commercial</div></div>
+    <div class="stat"><div class="num" data-fr="48 h" data-en="48h">48 h</div><div class="lab" data-fr="pour une première version opérationnelle" data-en="to a first operational version">pour une première version opérationnelle</div></div>
+    <div class="stat"><div class="num" data-fr="Direct" data-en="Direct">Direct</div><div class="lab" data-fr="un seul interlocuteur, des décisions rapides" data-en="one point of contact, faster decisions">un seul interlocuteur, des décisions rapides</div></div>
+  </div>
+</div>
+
+<!-- METHODE TEASER -->
+<section class="systems">
+  <div class="wrap">
+    <div class="shead">
+      <span class="kick" data-fr="La méthode Sevn" data-en="The Sevn method">La méthode Sevn</span>
+      <h2 class="h2" data-fr="Un système conçu autour de votre entreprise." data-en="A system designed around your business.">Un système conçu autour de votre entreprise.</h2>
+      <p class="lead" data-fr="Nous sélectionnons et configurons chaque composant selon votre cible, votre cycle de vente, vos critères de qualification et votre équipe. Pas de formule copiée-collée : un parcours cohérent pour attirer, traiter et convertir vos opportunités." data-en="We select and configure every component around your audience, sales cycle, qualification criteria and team. No copy-and-paste formula: one coherent journey to attract, manage and convert opportunities.">Nous sélectionnons et configurons chaque composant selon votre cible, votre cycle de vente, vos critères de qualification et votre équipe. Pas de formule copiée-collée : un parcours cohérent pour attirer, traiter et convertir vos opportunités.</p>
+    </div>
+    <div class="sysflow">
+      <div class="sysstep"><div class="idx">01</div><h3 data-fr="Capter" data-en="Capture">Capter</h3><p data-fr="Campagnes Meta &amp; Google ciblées sur votre zone." data-en="Meta &amp; Google campaigns targeted to your area." data-html>Campagnes Meta &amp; Google ciblées sur votre zone.</p></div>
+      <div class="sysstep"><div class="idx">02</div><h3 data-fr="Convertir" data-en="Convert">Convertir</h3><p data-fr="Landing pages haute conversion qui transforment le clic en demande." data-en="High-converting landing pages that turn a click into a request.">Landing pages haute conversion qui transforment le clic en demande.</p></div>
+      <div class="sysstep"><div class="idx">03</div><h3 data-fr="Qualifier" data-en="Qualify">Qualifier</h3><p data-fr="Filtrage qui écarte les curieux, garde les leads chauds." data-en="Filtering that removes the curious, keeps the hot leads.">Filtrage qui écarte les curieux, garde les leads chauds.</p></div>
+      <div class="sysstep"><div class="idx">04</div><h3 data-fr="Livrer" data-en="Deliver">Livrer</h3><p data-fr="Injection directe dans votre CRM, en temps réel." data-en="Direct injection into your CRM, in real time.">Injection directe dans votre CRM, en temps réel.</p></div>
+      <div class="sysstep"><div class="idx">05</div><h3 data-fr="Relancer" data-en="Follow up">Relancer</h3><p data-fr="Séquences SMS &amp; email pour qu'aucun lead ne refroidisse." data-en="SMS &amp; email sequences so no lead ever goes cold." data-html>Séquences SMS &amp; email pour qu'aucun lead ne refroidisse.</p></div>
+      <div class="sysstep"><div class="idx">06</div><h3 data-fr="Piloter" data-en="Track">Piloter</h3><p data-fr="Dashboard temps réel : coût, contact, RDV. Tout mesuré." data-en="Real-time dashboard: cost, contact, appointments. Everything measured.">Dashboard temps réel : coût, contact, RDV. Tout mesuré.</p></div>
+      <div class="sysstep hl"><span class="badge" data-fr="Option" data-en="Add-on">Option</span><div class="idx">07</div><h3 data-fr="Closer" data-en="Close">Closer</h3><p data-fr="Un commercial dédié appelle et pose les RDV dans votre agenda." data-en="A dedicated closer calls and books appointments straight into your calendar.">Un commercial dédié appelle et pose les RDV dans votre agenda.</p></div>
+      <div class="sysstep" style="display:grid;place-content:center;text-align:center"><a href="methode.html" style="color:var(--blue-elec);font-weight:500;font-size:15px" data-fr="Voir la méthode →" data-en="See the method →">Voir la méthode →</a></div>
+    </div>
+  </div>
+</section>
+
+<!-- CRM SPOTLIGHT -->
+<section>
+  <div class="wrap spot">
+    <div>
+      <span class="kick" data-fr="CRM &amp; systèmes sur mesure" data-en="Custom CRM &amp; systems" data-html>CRM &amp; systèmes sur mesure</span>
+      <h2 class="h2" data-fr="Votre CRM doit s’adapter à votre entreprise. Pas l’inverse." data-en="Your CRM should fit your business. Not the other way around.">Votre CRM doit s’adapter à votre entreprise. Pas l’inverse.</h2>
+      <p class="lead mt-s" data-fr="Vous avez déjà vos campagnes, votre équipe ou vos partenaires ? Nous pouvons construire uniquement le système qui centralise vos prospects, automatise leur suivi et simplifie le travail de vos équipes — sans empiler des abonnements ni payer pour des fonctions inutiles." data-en="Already have campaigns, an in-house team or trusted partners? We can build only the system that centralizes your leads, automates follow-up and simplifies your team’s work — without stacking subscriptions or paying for features you never use.">Vous avez déjà vos campagnes, votre équipe ou vos partenaires ? Nous pouvons construire uniquement le système qui centralise vos prospects, automatise leur suivi et simplifie le travail de vos équipes — sans empiler des abonnements ni payer pour des fonctions inutiles.</p>
+      <ul>
+        <li><span class="ck">✓</span><span data-fr="CRM construit autour de votre processus réel" data-en="CRM built around your real process">CRM construit autour de votre processus réel</span></li>
+        <li><span class="ck">✓</span><span data-fr="Automatisations, relances et intégrations sur mesure" data-en="Custom automations, follow-ups and integrations">Automatisations, relances et intégrations sur mesure</span></li>
+        <li><span class="ck">✓</span><span data-fr="Système rapide, simple à utiliser et évolutif" data-en="A fast, simple and scalable system">Système rapide, simple à utiliser et évolutif</span></li>
+      </ul>
+      <a href="crm-sur-mesure.html" class="btn ghost mt-l" data-fr="Découvrir nos CRM sur mesure →" data-en="Explore our custom CRM systems →">Découvrir nos CRM sur mesure →</a>
+    </div>
+    <div class="mock">
+      <div class="top"><i></i><i></i><i></i><span>crm.sevnsystems.com</span></div>
+      <div class="list">
+        <div class="mrow"><div class="who"><div class="av">ML</div><div><b>Marie L.</b><small data-fr="Implant · Paris 15" data-en="Implant · Paris 15">Implant · Paris 15</small></div></div><span class="tag n" data-fr="Nouveau" data-en="New">Nouveau</span></div>
+        <div class="mrow"><div class="who"><div class="av">TR</div><div><b>Thomas R.</b><small data-fr="Pompe à chaleur · Lyon" data-en="Heat pump · Lyon">Pompe à chaleur · Lyon</small></div></div><span class="tag h" data-fr="À rappeler" data-en="To call back">À rappeler</span></div>
+        <div class="mrow"><div class="who"><div class="av">SK</div><div><b>Sophie K.</b><small data-fr="Rénovation · Bordeaux" data-en="Renovation · Bordeaux">Rénovation · Bordeaux</small></div></div><span class="tag w" data-fr="RDV posé" data-en="Booked">RDV posé</span></div>
+        <div class="mrow"><div class="who"><div class="av">AB</div><div><b>Alexandre B.</b><small data-fr="Esthétique · Marseille" data-en="Aesthetics · Marseille">Esthétique · Marseille</small></div></div><span class="tag n" data-fr="Nouveau" data-en="New">Nouveau</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SECTORS -->
+<section class="sectors">
+  <div class="wrap">
+    <div class="shead">
+      <span class="kick" data-fr="Secteurs" data-en="Industries">Secteurs</span>
+      <h2 class="h2" data-fr="Une expertise par verticale" data-en="Expertise for every vertical">Une expertise par verticale</h2>
+      <p class="lead" data-fr="Nous nous concentrons sur les secteurs où un seul client vaut plusieurs milliers d'euros." data-en="We focus on industries where a single customer is worth thousands of euros.">Nous nous concentrons sur les secteurs où un seul client vaut plusieurs milliers d'euros.</p>
+    </div>
+    <div class="secgrid">
+      <a class="seccard" href="secteurs.html"><span class="star" data-fr="Top" data-en="Top">Top</span><span class="e">🦷</span><h4 data-fr="Dentaire" data-en="Dental">Dentaire</h4><span class="m" data-fr="Implants, ortho, esthétique" data-en="Implants, orthodontics, cosmetic">Implants, ortho, esthétique</span></a>
+      <a class="seccard" href="secteurs.html"><span class="star" data-fr="Top" data-en="Top">Top</span><span class="e">💆</span><h4 data-fr="Esthétique" data-en="Aesthetics">Esthétique</h4><span class="m" data-fr="Laser, cryo, soins" data-en="Laser, cryo, treatments">Laser, cryo, soins</span></a>
+      <a class="seccard" href="secteurs.html"><span class="star" data-fr="Top" data-en="Top">Top</span><span class="e">🔥</span><h4 data-fr="Pompe à chaleur" data-en="Heat pump">Pompe à chaleur</h4><span class="m" data-fr="PAC air/eau, air/air" data-en="Air/water, air/air">PAC air/eau, air/air</span></a>
+      <a class="seccard" href="secteurs.html"><span class="e">☀️</span><h4 data-fr="Solaire" data-en="Solar">Solaire</h4><span class="m" data-fr="Photovoltaïque, autoconso" data-en="Photovoltaic, self-consumption">Photovoltaïque, autoconso</span></a>
+      <a class="seccard" href="secteurs.html"><span class="e">🏠</span><h4 data-fr="Rénovation" data-en="Renovation">Rénovation</h4><span class="m" data-fr="Ampleur, isolation" data-en="Deep retrofit, insulation">Ampleur, isolation</span></a>
+      <a class="seccard" href="secteurs.html"><span class="e">🔑</span><h4 data-fr="Immobilier" data-en="Real estate">Immobilier</h4><span class="m" data-fr="Achat, vente, mandat" data-en="Buying, selling, listings">Achat, vente, mandat</span></a>
+      <a class="seccard" href="secteurs.html"><span class="e">👂</span><h4 data-fr="Audioprothèse" data-en="Hearing aids">Audioprothèse</h4><span class="m" data-fr="Appareils, bilans" data-en="Devices, hearing tests">Appareils, bilans</span></a>
+      <a class="seccard" href="secteurs.html"><span class="e">💰</span><h4 data-fr="Patrimoine" data-en="Wealth">Patrimoine</h4><span class="m" data-fr="SCPI, mutuelle senior" data-en="Real estate funds, senior insurance">SCPI, mutuelle senior</span></a>
+    </div>
+  </div>
+</section>
+
+<!-- WHY (3) -->
+<section>
+  <div class="wrap">
+    <div class="shead"><span class="kick" data-fr="Pourquoi Sevn Systems" data-en="Why Sevn Systems">Pourquoi Sevn Systems</span><h2 class="h2" data-fr="Pas seulement des leads. Un système pilotable." data-en="Not just leads. A system you can manage.">Pas seulement des leads. Un système pilotable.</h2></div>
+    <div class="grid-3">
+      <div class="card"><div class="ic">🧩</div><h3 data-fr="Conception sur mesure" data-en="Bespoke design">Conception sur mesure</h3><p data-fr="Le ciblage, les messages, la qualification et le parcours sont construits à partir de votre activité — pas d'un modèle générique." data-en="Targeting, messaging, qualification and the customer journey are built around your business — not a generic template.">Le ciblage, les messages, la qualification et le parcours sont construits à partir de votre activité — pas d'un modèle générique.</p><div class="kpi" data-fr="Votre marché, votre système" data-en="Your market, your system">Votre marché, votre système</div></div>
+      <div class="card"><div class="ic">⚙️</div><h3 data-fr="Gestion commerciale intégrée" data-en="Integrated sales operations">Gestion commerciale intégrée</h3><p data-fr="Les opportunités arrivent au bon endroit, avec un pipeline et des relances adaptés à votre équipe et à votre façon de vendre." data-en="Opportunities reach the right place, with a pipeline and follow-ups tailored to your team and the way you sell.">Les opportunités arrivent au bon endroit, avec un pipeline et des relances adaptés à votre équipe et à votre façon de vendre.</p><div class="kpi" data-fr="Du prospect au suivi" data-en="From prospect to follow-up">Du prospect au suivi</div></div>
+      <div class="card"><div class="ic">📊</div><h3 data-fr="ROI mieux piloté" data-en="Better ROI control">ROI mieux piloté</h3><p data-fr="Vous reliez les dépenses aux prospects, aux rendez-vous et aux ventes pour identifier ce qui fonctionne et ajuster les investissements." data-en="Connect spend to leads, appointments and sales to identify what works and adjust your investment.">Vous reliez les dépenses aux prospects, aux rendez-vous et aux ventes pour identifier ce qui fonctionne et ajuster les investissements.</p><div class="kpi" data-fr="Des décisions fondées sur les données" data-en="Data-informed decisions">Des décisions fondées sur les données</div></div>
+    </div>
+    <div class="center mt-l"><a href="pourquoi.html" class="btn" data-fr="Toutes nos garanties →" data-en="All our guarantees →">Toutes nos garanties →</a></div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="sectors">
+  <div class="wrap">
+    <div class="shead"><span class="kick" data-fr="Ils nous font confiance" data-en="They trust us">Ils nous font confiance</span><h2 class="h2" data-fr="Ce que disent nos clients" data-en="What our clients say">Ce que disent nos clients</h2>
+      <p style="margin-top:14px;font-size:14px;color:var(--grey-2)" data-fr="Témoignages anonymisés à la demande de nos clients." data-en="Testimonials anonymized at our clients' request.">Témoignages anonymisés à la demande de nos clients.</p></div>
+    <div class="tgrid">
+      <div class="tcard"><div class="stars">★★★★★</div><p data-fr="« Les leads arrivent dans le CRM déjà qualifiés, mon équipe rappelle dans la foulée. Le taux de transformation a clairement grimpé. »" data-en="“Leads arrive in the CRM already qualified, my team calls back right away. The conversion rate has clearly gone up.”">« Les leads arrivent dans le CRM déjà qualifiés, mon équipe rappelle dans la foulée. Le taux de transformation a clairement grimpé. »</p><div class="by"><div class="av">CD</div><div><b data-fr="Centre dentaire" data-en="Dental center">Centre dentaire</b><small data-fr="Île-de-France" data-en="Île-de-France">Île-de-France</small></div></div></div>
+      <div class="tcard"><div class="stars">★★★★★</div><p data-fr="« Ce que j'apprécie : je suis le seul de ma zone à recevoir ces leads. Plus de guerre des prix sur les mêmes contacts. »" data-en="“What I like: I'm the only one in my area receiving these leads. No more price war over the same contacts.”">« Ce que j'apprécie : je suis le seul de ma zone à recevoir ces leads. Plus de guerre des prix sur les mêmes contacts. »</p><div class="by"><div class="av">IS</div><div><b data-fr="Installateur solaire" data-en="Solar installer">Installateur solaire</b><small data-fr="Rhône-Alpes" data-en="Rhône-Alpes">Rhône-Alpes</small></div></div></div>
+      <div class="tcard"><div class="stars">★★★★★</div><p data-fr="« Le dashboard est limpide. Je vois exactement ce que coûte chaque lead et lesquels convertissent. Enfin de la visibilité. »" data-en="“The dashboard is crystal clear. I see exactly what each lead costs and which ones convert. Finally some visibility.”">« Le dashboard est limpide. Je vois exactement ce que coûte chaque lead et lesquels convertissent. Enfin de la visibilité. »</p><div class="by"><div class="av">AI</div><div><b data-fr="Agence immobilière" data-en="Real estate agency">Agence immobilière</b><small data-fr="Nouvelle-Aquitaine" data-en="Nouvelle-Aquitaine">Nouvelle-Aquitaine</small></div></div></div>
+    </div>
+    <div class="center mt-l"><a href="cas-clients.html" class="btn ghost" data-fr="Voir les cas clients →" data-en="See case studies →">Voir les cas clients →</a></div>
+  </div>
+</section>
+
+<!-- FINAL -->
+<section class="final">
+  <div class="wrap">
+    <div class="box">
+      <span class="kick" data-fr="Votre prochain levier de croissance" data-en="Your next growth lever">Votre prochain levier de croissance</span>
+      <h2 class="h2" data-fr="Construisons un système adapté à vos objectifs." data-en="Let's build a system around your goals.">Construisons un système adapté à vos objectifs.</h2>
+      <p data-fr="Ensemble, nous identifions les points de friction de votre acquisition et de votre gestion commerciale, puis nous concevons le dispositif qui vous correspond." data-en="Together, we identify the friction in your acquisition and sales operations, then design the system that fits your business.">Ensemble, nous identifions les points de friction de votre acquisition et de votre gestion commerciale, puis nous concevons le dispositif qui vous correspond.</p>
+      <a href="contact.html" class="btn white lg" data-fr="Parler de mon projet →" data-en="Discuss my project →">Parler de mon projet →</a>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="wrap foot">
+    <div class="brand"><svg width="360" height="72" viewBox="0 0 360 72" xmlns="http://www.w3.org/2000/svg">
+  <title>SE7N SYSTEMS — logo fond clair</title>
+  <text x="0" y="50" font-family="Inter,-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-size="42" font-weight="800" letter-spacing="0.5">
+    <tspan fill="#1D1D1F">SE</tspan><tspan fill="#1F8BFF">7</tspan><tspan fill="#1D1D1F">N </tspan><tspan fill="#1F8BFF">SYSTEMS</tspan>
+  </text>
+</svg>
+<p class="desc" data-fr="Des systèmes d’acquisition conçus sur mesure, reliés à votre CRM et à votre gestion commerciale." data-en="Bespoke acquisition systems connected to your CRM and sales operations.">Des systèmes d’acquisition conçus sur mesure, reliés à votre CRM et à votre gestion commerciale.</p></div>
+    <div><h5 data-fr="Produit" data-en="Product">Produit</h5><a href="methode.html" data-fr="La méthode" data-en="The method">La méthode</a><a href="secteurs.html" data-fr="Secteurs" data-en="Industries">Secteurs</a><a href="cas-clients.html" data-fr="Cas clients" data-en="Case studies">Cas clients</a><a href="pourquoi.html" data-fr="Pourquoi nous" data-en="Why us">Pourquoi nous</a></div>
+    <div><h5 data-fr="Ressources" data-en="Resources">Ressources</h5><a href="blog.html" data-fr="Blog" data-en="Blog">Blog</a><a href="contact.html" data-fr="Devis gratuit" data-en="Free quote">Devis gratuit</a><a href="mailto:contact@sevnsystems.com">contact@sevnsystems.com</a></div>
+    <div><h5 data-fr="Légal" data-en="Legal">Légal</h5><a href="mentions-legales.html" data-fr="Mentions légales" data-en="Legal notice">Mentions légales</a><a href="confidentialite.html" data-fr="Confidentialité" data-en="Privacy">Confidentialité</a><a href="cgv.html" data-fr="CGV" data-en="Terms">CGV</a></div>
+  </div>
+  <div class="foot-bot"><span>© 2026 Sevn Systems</span><span>sevnsystems.com</span></div>
+</footer>
+
+<script src="script.js"></script>
+<a class="btn rdv-float" href="/rdv.html"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M7 3v4m10-4v4M3 10h18"/></svg><span data-fr="Prendre rendez-vous" data-en="Book a call">Prendre rendez-vous</span></a>
+</body>
+</html>
